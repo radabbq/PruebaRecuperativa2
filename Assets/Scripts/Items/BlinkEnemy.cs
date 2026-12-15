@@ -11,19 +11,19 @@ public class BlinkEnemy : MonoBehaviour, IDamagable
 
     public void Damage(int direction)
     {
-        StartCoroutine(Blink());
+        StartCoroutine(Blink());//TODO BN HASTA ACÁ PORQUE ESOT INICIA LA CUESITON
     }
 
-    IEnumerator Blink()
+    IEnumerator Blink() 
     {
         enemyCollider.enabled = false;
         spriteRenderer.color = hitColor;
 
         for (int i = 0; i < blinkTimes; i++)
         {
-            gameObject.SetActive(false);
+            spriteRenderer.enabled = false;//gameObject.SetActive(false); //SETACTIVE EN CORRUTINA?
             yield return new WaitForSeconds(blinkWait);
-            gameObject.SetActive(true);
+            spriteRenderer.enabled = true;//gameObject.SetActive(true);//cambio de llamar a GameObject a pasar a llamar al SpriteRenderer (cambio de color). Llamando al GObject disableamos el objeto en si.
             yield return new WaitForSeconds(blinkWait);
         }
 
