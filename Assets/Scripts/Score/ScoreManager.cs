@@ -13,7 +13,7 @@ public class ScoreManager : MonoBehaviour
     {
         itemValuesDictionary = new Dictionary<GameItem, int>();
 
-        for (int i = 0; i < itemNames.Count - 1; i++)
+        for (int i = 0; i < itemNames.Count ; i++) //-1 borrado del código porque detiene el proceso antes del final de la lista, en el cual la llave "key" estaba
         {
             GameItem itemName = itemNames[i];
             int itemValue = itemValues[i];
