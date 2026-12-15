@@ -6,13 +6,16 @@ public class Gate : MonoBehaviour
     [SerializeField] int gemsToOpen;
     [SerializeField] float openDelay;
 
+    private int gemsDestroyed;
+    private bool isOpening;
+
     void OnEnable()
     {
-        // TODO
+        //TODO//NO SE COMO AVANZAR ACÁ
     }
 
     void OnDisable()
     {
-        // TODO
+        // TODO//X2
     }
 }

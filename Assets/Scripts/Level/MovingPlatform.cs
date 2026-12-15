@@ -14,7 +14,12 @@ public class MovingPlatform : MonoBehaviour
 
     Vector2 MyMoveTowards(Vector2 current, Vector2 target, float maxDelta)
     {
-        // TODO
-        return current;
+        Vector2 toTarget = target - current;//Se le asigna una posición a la plataforma
+        float distance = toTarget.magnitude;
+
+        if (distance <= maxDelta) ;
+
+        return target;
+        
     }
 }
